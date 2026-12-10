@@ -243,7 +243,7 @@ catalogue~\citep{Christiansen2020}. By the end of Week~4 you will have done a sm
 1 & \textbf{Foundations.} Python crash course, GitHub, transit physics; a real Kepler light curve on screen, your own target chosen. & 00, 01\\
 2 & \textbf{Find it.} Detrending + Box Least Squares; Kepler-10\,b recovered from raw NASA data; your target searched. & 02\\
 3 & \textbf{Measure it.} Transit model fit, error bars, planet radius compared with the literature. & 03\\
-4 & \textbf{Know your limits.} Injection--recovery completeness map, one controlled experiment, report and talk. & 04\\
+4 & \textbf{Know your limits.} Injection--recovery completeness map, one controlled experiment, final report. & 04\\
 \bottomrule
 \end{tabularx}
 \end{center}
@@ -266,7 +266,6 @@ Collaboration and help are encouraged; the code, figures and write-up in your re
 \begin{itemize}
   \item A public GitHub repo that runs from top to bottom.
   \item A 4--6 page paper-style report (template provided).
-  \item A 5-minute talk or a poster at Demo Day (5~January~2027).
 \end{itemize}
 
 \textbf{Software.} Python, NumPy, Matplotlib, Astropy, Lightkurve; optional batman, wotan, emcee.
@@ -296,7 +295,7 @@ This project uses that data to teach the full arc of a research problem:
   \item \textbf{Search algorithms:} Box Least Squares (BLS)~\citep{Kovacs2002}, periodograms, false alarms.
   \item \textbf{Model fitting:} physical transit models~\citep{MandelAgol2002,Kreidberg2015}, least squares, error bars, MCMC.
   \item \textbf{Calibration:} injection--recovery tests that measure your own detection efficiency~\citep{Christiansen2013,Christiansen2020}.
-  \item \textbf{Communication:} a reproducible repository, a paper-style report, and a talk.
+  \item \textbf{Communication:} a reproducible repository and a paper-style report.
 \end{enumerate}
 
 \subsection{What you will be able to say at the end}
@@ -323,7 +322,7 @@ Astronomy & explain the transit method; relate transit depth, duration and perio
 Data & query the MAST archive; tell SAP from PDCSAP flux; handle time systems, quality flags, gaps, and cadence.\\
 Statistics & fit a model by least squares; estimate and propagate uncertainties; understand SNR, false alarms, binomial errors, and (optionally) MCMC.\\
 Research method & design a controlled experiment; measure a pipeline's completeness; state assumptions; compare results to the literature honestly.\\
-Communication & write a methods section; make a clear figure; give a 5-minute talk; maintain a reproducible repository.\\
+Communication & write a methods section; make a clear figure; maintain a reproducible repository.\\
 \bottomrule
 \end{tabularx}
 \end{center}
@@ -359,7 +358,6 @@ The project starts on \textbf{Monday 7 December 2026}. All deadlines are \textbf
 2 & 14--20 Dec 2026 & Checkpoint 2: periodogram and phase-folded transit of Kepler-10\,b with the recovered period.\\
 3 & 21--27 Dec 2026 & Checkpoint 3: planet radius with an error bar, compared with the published value; Methods draft.\\
 4 & 28 Dec 2026 -- 3 Jan 2027 & \textbf{Final submission:} repo tagged \texttt{v1.0}, report PDF, completeness map.\\
--- & Tue 5 Jan 2027 & Demo Day: 5-minute talk or poster (schedule shared after the final submission).\\
 \bottomrule
 \end{tabularx}
 \end{center}
@@ -905,7 +903,7 @@ print(ft.summary()); print(fb.summary())
 \weekbanner{4}{Know your limits}{Injection--recovery: measure your own pipeline's detection efficiency}
 
 \textbf{Goals.} Measure your pipeline's completeness as a function of period and radius on synthetic and real data; summarise it
-with an efficiency curve; run one controlled experiment that changes one pipeline choice; present everything.
+with an efficiency curve; run one controlled experiment that changes one pipeline choice; write it all up.
 
 \begin{center}
 \small
@@ -918,11 +916,10 @@ Each student writes down their recovery criteria and the one experiment they wil
 Self & \textbf{Notebook 04 \S1--2:} one injection by hand; the synthetic grid; completeness map; efficiency curve and \(S_{50}\). & \hrs{2}\\
 Self & \textbf{Notebook 04 \S3:} the real-data grid with the known planet masked. Let it run in parallel or overnight (\texttt{scripts/run\_injection\_recovery.py}). & \hrs{1 + compute}\\
 Self & \textbf{Notebook 04 \S4:} your controlled experiment (same seed, change one thing). & \hrs{3}\\
-Session B & \textbf{Writing and talk workshop:} peer review of drafts in pairs; poster and slide clinic; dry runs. & \hrs{3}\\
+Session B & \textbf{Writing workshop:} peer review of report drafts in pairs; figure clinic. & \hrs{3}\\
 Self & Finish report, clean repo, tag release \texttt{v1.0}; submit by Sun 3 Jan 2027, 23:59 IST. & \hrs{2--3}\\
-End & \textbf{Demo Day (Tue 5 Jan 2027):} 5-minute talks or posters, 2 minutes of questions each. & \hrs{2--3}\\
 \midrule
- & \textbf{Total} & \textbf{13--15}\\
+ & \textbf{Total} & \textbf{13--14}\\
 \bottomrule
 \end{tabularx}
 \end{center}
@@ -955,7 +952,7 @@ for injections must be the ones you used for the real search. If you change the 
   \item Completeness maps (synthetic and real) with the number of injections per cell stated.
   \item Efficiency curve with your \(S_{50}\) (the SNR at which you find half the planets).
   \item One controlled experiment with a one-sentence conclusion supported by a figure.
-  \item Final report (Section~\ref{sec:deliverables}), repo tagged \texttt{v1.0}, talk or poster delivered.
+  \item Final report (Section~\ref{sec:deliverables}), repo tagged \texttt{v1.0}, submitted through the form.
 \end{checklist}
 \end{checkpoint}
 
@@ -1002,9 +999,6 @@ Use \texttt{docs/report\_template.tex} (or the free AASTeX template on Overleaf)
   \item \textbf{References}: at least the data source, the software you used~\citep{Lightkurve2018,Astropy2022} and the papers you compared with.
 \end{enumerate}
 
-\subsection{3. The talk (5 min) or poster}
-Five slides is enough: the question; the data; the found planet and its radius; the completeness map; the one thing you learned.
-One idea per slide, big figures, axis labels readable from the back of the room.
 
 \subsection{Rubric}
 \begin{center}
@@ -1016,8 +1010,7 @@ One idea per slide, big figures, axis labels readable from the back of the room.
 Baseline science & 25 & Planet recovered; radius with an error bar; compared with literature. & Two-pass detrending justified; batman with prior; disagreements explained physically.\\
 Injection--recovery & 25 & Completeness map and efficiency curve, recovery criteria stated. & Controlled experiment with error bars and a clear, supported conclusion.\\
 Code \& reproducibility & 20 & Repo runs; README with commands; regular commits. & Own module or tests added; clean, documented, release tagged.\\
-Report & 20 & All sections present; labelled figures; sources cited. & Reads like a short paper; every number traceable to code.\\
-Talk / poster & 10 & Clear, on time. & Tells a story; handles questions well.\\
+Report & 30 & All sections present; labelled figures; sources cited. & Reads like a short paper; every number traceable to code.\\
 \bottomrule
 \end{tabularx}
 \end{center}
@@ -1256,7 +1249,6 @@ down on day 1; set up a chat channel with one thread per week.
 \textbf{Checkpoints:} a 3-minute check per student at the end of each Session~B (``show me your figure, explain one choice'') catches
 problems early. Keep a simple spreadsheet: student \(\times\) week \(\times\) done / partial / stuck.
 
-\textbf{Demo Day:} invite faculty. 5 minutes per talk with a strict timer, or a poster session if the group is large.
 \end{instructor}
 
 \paragraph{Reference results (answer key).} Produced with the code in this repository (median detrending; trapezoid unless stated):
