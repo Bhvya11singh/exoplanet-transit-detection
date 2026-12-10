@@ -249,11 +249,14 @@ catalogue~\citep{Christiansen2020}. By the end of Week~4 you will have done a sm
 \end{center}
 
 \begin{multicols}{2}
+\textbf{Dates.} Starts Monday 7~December~2026. Weekly checkpoints are due each Sunday;
+final submission Sunday 3~January~2027 (Section~\ref{sec:schedule}).
+
 \textbf{Time.} Core track \textbf{10--15\,h/week}: two club sessions (\(\sim\)2\,h and \(\sim\)3\,h) plus self-paced work.
 Every week also has a \emph{Going further} box for students who want to (or can) work full-time.
 
-\textbf{Who.} Freshmen to seniors. No coding experience is assumed: Week~1 starts from
-\texttt{print("hello")}. Seniors are expected to go further and to help.
+\textbf{Who.} Open to all undergraduate and postgraduate students (BTech, BS, MSc, MTech, PhD), from any institute.
+No coding experience is assumed: Week~1 starts from \texttt{print("hello")}. Experienced students are expected to go further and to help.
 
 \textbf{Format.} Every student builds their \emph{own} GitHub repository: it is your portfolio piece.
 Collaboration and help are encouraged; the code, figures and write-up in your repo must be your own.
@@ -263,7 +266,7 @@ Collaboration and help are encouraged; the code, figures and write-up in your re
 \begin{itemize}
   \item A public GitHub repo that runs from top to bottom.
   \item A 4--6 page paper-style report (template provided).
-  \item A 5-minute talk or a poster at Demo Day.
+  \item A 5-minute talk or a poster at Demo Day (5~January~2027).
 \end{itemize}
 
 \textbf{Software.} Python, NumPy, Matplotlib, Astropy, Lightkurve; optional batman, wotan, emcee.
@@ -343,6 +346,30 @@ Session B (end of week) & \(\sim\)2--3\,h & Hack lab: debug together, show-and-t
 \end{tabularx}
 \end{center}
 
+\subsection{Schedule and submission}
+\label{sec:schedule}
+The project starts on \textbf{Monday 7 December 2026}. All deadlines are \textbf{23:59 IST}.
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{@{}l l Y@{}}
+\toprule
+\textbf{Week} & \textbf{Dates} & \textbf{Due (Sunday, 23:59 IST)}\\
+\midrule
+1 & 7--13 Dec 2026 & Checkpoint 1: repo created; first light curve plotted; target chosen.\\
+2 & 14--20 Dec 2026 & Checkpoint 2: periodogram and phase-folded transit of Kepler-10\,b with the recovered period.\\
+3 & 21--27 Dec 2026 & Checkpoint 3: planet radius with an error bar, compared with the published value; Methods draft.\\
+4 & 28 Dec 2026 -- 3 Jan 2027 & \textbf{Final submission:} repo tagged \texttt{v1.0}, report PDF, completeness map.\\
+-- & Tue 5 Jan 2027 & Demo Day: 5-minute talk or poster (schedule shared after the final submission).\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\textbf{How to submit.} Everything goes through the project's \textbf{submission Google Form} (the link is in the project
+announcements). For each checkpoint, submit the link to your public GitHub repo and the commit (or tag) to be reviewed;
+the work itself stays in the repo. For the final submission, push the report PDF to \texttt{report/} in your repo,
+tag the release \texttt{v1.0}, and submit the repo link and the tag in the form. Commits pushed after a deadline are not
+reviewed for that checkpoint. There is no separate portal.
+
 \subsection{Two tracks in one project}
 \begin{itemize}
   \item \textbf{Core track} (everyone). The numbered tasks and the \emph{Checkpoint} box of each week.
@@ -354,6 +381,7 @@ Session B (end of week) & \(\sim\)2--3\,h & Hack lab: debug together, show-and-t
 
 \subsection{Expectations by year}
 Everybody does the same core project; expectations scale with experience.
+Postgraduate students (MSc, MTech, PhD) follow the \textbf{juniors \& seniors} column.
 \begin{center}
 \small
 \begin{tabularx}{\linewidth}{@{}L{2.8cm} Y Y@{}}
@@ -891,8 +919,8 @@ Self & \textbf{Notebook 04 \S1--2:} one injection by hand; the synthetic grid; c
 Self & \textbf{Notebook 04 \S3:} the real-data grid with the known planet masked. Let it run in parallel or overnight (\texttt{scripts/run\_injection\_recovery.py}). & \hrs{1 + compute}\\
 Self & \textbf{Notebook 04 \S4:} your controlled experiment (same seed, change one thing). & \hrs{3}\\
 Session B & \textbf{Writing and talk workshop:} peer review of drafts in pairs; poster and slide clinic; dry runs. & \hrs{3}\\
-Self & Finish report, clean repo, tag release \texttt{v1.0}. & \hrs{2--3}\\
-End & \textbf{Demo Day:} 5-minute talks or posters, 2 minutes of questions each. & \hrs{2--3}\\
+Self & Finish report, clean repo, tag release \texttt{v1.0}; submit by Sun 3 Jan 2027, 23:59 IST. & \hrs{2--3}\\
+End & \textbf{Demo Day (Tue 5 Jan 2027):} 5-minute talks or posters, 2 minutes of questions each. & \hrs{2--3}\\
 \midrule
  & \textbf{Total} & \textbf{13--15}\\
 \bottomrule
@@ -1223,7 +1251,7 @@ Colab: ``session crashed'' & Out of memory: fewer quarters or a smaller injectio
 in the README badges and in the notebooks' first cell; run every notebook in Colab yourself; download the Kepler-10 quarters 3--4 FITS files to a shared drive in case MAST is
 down on day 1; set up a chat channel with one thread per week.
 
-\textbf{Mentoring:} pair each freshman/sophomore with a junior/senior for Session~B. Rotate pairs in Week~3.
+\textbf{Mentoring:} pair each newer student (freshman/sophomore) with an experienced one (junior/senior or postgraduate) for Session~B. Rotate pairs in Week~3.
 
 \textbf{Checkpoints:} a 3-minute check per student at the end of each Session~B (``show me your figure, explain one choice'') catches
 problems early. Keep a simple spreadsheet: student \(\times\) week \(\times\) done / partial / stuck.

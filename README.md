@@ -1,6 +1,6 @@
 # Exoplanet Transit Detection: Winter Project
 
-**Astronomy Club · 4-week winter project · freshmen to seniors · no experience required**
+**Astronomy Club · 4-week winter project · open to all UG and PG students · no experience required**
 
 Find a planet in NASA data, measure it, and then measure how good *you* are at finding planets.
 
@@ -25,6 +25,25 @@ Links only: [`docs/RESOURCES.md`](docs/RESOURCES.md).
 | 2 | **Find it** | Detrending + BLS; Kepler-10 b recovered blind; your target searched | [02](notebooks/02_detrend_and_bls.ipynb) |
 | 3 | **Measure it** | Transit fit, error bars, planet radius compared with literature | [03](notebooks/03_fit_transit_radius.ipynb) |
 | 4 | **Know your limits** | Injection–recovery completeness map, a controlled experiment, report + talk | [04](notebooks/04_injection_recovery.ipynb) |
+
+## Dates and submission
+
+The project starts on **Monday 7 December 2026**. All deadlines are **23:59 IST**.
+
+| Week | Dates | Due (Sunday, 23:59 IST) |
+|---|---|---|
+| 1 | 7–13 Dec 2026 | Checkpoint 1: repo created, first light curve plotted, target chosen |
+| 2 | 14–20 Dec 2026 | Checkpoint 2: Kepler-10 b periodogram and folded transit, period recovered |
+| 3 | 21–27 Dec 2026 | Checkpoint 3: planet radius with error bar vs. published value; Methods draft |
+| 4 | 28 Dec 2026 – 3 Jan 2027 | **Final submission:** repo tagged `v1.0`, report PDF, completeness map |
+| – | Tue 5 Jan 2027 | Demo Day: 5-minute talk or poster |
+
+**How to submit:** use the project's submission **Google Form** (link in the project announcements). For each
+checkpoint, submit your public repo link and the commit or tag to review. For the final submission, push the report
+PDF to `report/` in your repo, tag `v1.0`, and submit the repo link and tag. There is no separate portal.
+
+**Who can join:** all undergraduate and postgraduate students (BTech, BS, MSc, MTech, PhD), from any institute.
+Postgraduates follow the *juniors & seniors* expectations in the guide.
 
 Core track: **10–15 h/week** (two club sessions + self-paced). Every week has a *Going further*
 section for anyone who can work full-time.
@@ -119,7 +138,7 @@ The guide compiles with a basic TeX Live install and on Overleaf. It uses Palati
 1. Click **Use this template** at the top of this page to create your own repo. That repo is your portfolio piece.
 2. Add a `LOG.md` and commit at least once per working session.
 3. Replace this README's top section with *your* project: target, headline numbers, one figure, and how to reproduce them.
-4. Tag `v1.0` at Demo Day.
+4. Tag `v1.0` and submit the form by Sunday 3 January 2027, 23:59 IST.
 
 ## Credits and licence
 
